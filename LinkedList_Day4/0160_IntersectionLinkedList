@@ -1,0 +1,28 @@
+Question - 6
+Intersection of Two Linkedlist 
+LeetCode - 160
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode(int x) {
+ *         val = x;
+ *         next = null;
+ *     }
+ * }
+ */
+public class Solution {
+    public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
+        ListNode modiji = headA;
+        ListNode rahulBhai = headB;
+
+        while(modiji != rahulBhai) {
+            modiji = (modiji == null) ? headB : modiji.next;
+            rahulBhai = (rahulBhai == null) ? headA : rahulBhai.next;
+        }
+        return modiji;
+    }
+}
+Time - O(N)
+Space - O(1)
